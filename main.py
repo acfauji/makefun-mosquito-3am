@@ -7,13 +7,15 @@ and the spot on the body it bit, with no explanation and no second line.
 
 from pathlib import Path
 
-LINE = "3:04 a.m., on your pillow: I bit your eyelid; I'll get the other one when it stops blinking."
+LINE = "3:04 a.m., on the couch: the TV asked 'are you still watching?' and I bit your eyelid. I said no."
 LIMIT = 100
 TARGET = Path("/output") / "entry.txt"
 
 
 def write_entry(text: str = LINE) -> str:
     body = text.strip()
+    if "\n" in body or "\r" in body:
+        raise ValueError("entry must be a single line")
     if not 1 <= len(body) <= LIMIT:
         raise ValueError(f"entry must be 1-{LIMIT} characters, got {len(body)}")
     TARGET.parent.mkdir(parents=True, exist_ok=True)
