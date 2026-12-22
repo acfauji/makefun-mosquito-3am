@@ -7,7 +7,7 @@ and the spot on the body it bit, with no explanation and no second line.
 
 from pathlib import Path
 
-LINE = "3:27 a.m., on your white noise machine: I bit your left eyelid. It said ocean. It's a fan. I'm real."
+LINE = "3:27 a.m., on your white noise machine: I bit your left eyelid. It said ocean. It's a fan. I'm not."
 LIMIT = 100
 TARGET = Path("/output") / "entry.txt"
 
