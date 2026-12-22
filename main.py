@@ -1,4 +1,4 @@
-"""The mosquito's line at 3:04 a.m., written to /output/entry.txt for make.fun.
+"""The mosquito's line at 3:27 a.m., written to /output/entry.txt for make.fun.
 
 The entry is one funny line, at most 100 characters, spoken by the mosquito
 that found its target at 3 a.m.: it names the time, the place in the room
@@ -7,7 +7,7 @@ and the spot on the body it bit, with no explanation and no second line.
 
 from pathlib import Path
 
-LINE = "3:04 a.m., on the couch: the TV asked 'are you still watching?' and I bit your eyelid. I said no."
+LINE = "3:27 a.m., on your white noise machine: I bit your left eyelid. It said ocean. It's a fan. I'm real."
 LIMIT = 100
 TARGET = Path("/output") / "entry.txt"
 
