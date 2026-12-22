@@ -1,0 +1,9 @@
+# runtime output of the entry program
+output/
+.partial
+.venv/
+
+# python leftovers
+__pycache__/
+*.py[cod]
+.pytest_cache/
